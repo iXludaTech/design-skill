@@ -1,0 +1,7 @@
+{
+  "name": "business-model-canvas",
+  "slug": "bmc",
+  "description": "Generate pixel-accurate Osterwalder/Strategyzer Business Model Canvas visualizations as interactive, self-contained HTML or PowerPoint files.",
+  "category": "productivity",
+  "tags": ["business-model", "strategy", "canvas", "visualization", "powerpoint", "strategyzer"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "business-model-canvas",
+  "description": "AI skills for generating professional Business Model Canvas visualizations — pixel-accurate Osterwalder/Strategyzer layout as interactive, self-contained HTML with dark mode, inline editing, and HTML/JSON/Markdown export, plus PowerPoint output.",
+  "version": "2.0.0",
+  "author": "iXludaTech",
+  "keywords": ["business-model-canvas", "bmc", "strategyzer", "osterwalder", "strategy", "business-model", "canvas"],
+  "logo": "assets/logo.png"
+}
